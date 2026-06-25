@@ -1,0 +1,7 @@
+Collection
+- represents group of elements/objects/data into single entity
+- root interface of all the collections
+- extended to many interfaces (List, Set....) except Map
+- this interface is available in java.util package
+- primitive data types are not allowed
+
